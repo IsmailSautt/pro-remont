@@ -19,7 +19,7 @@
         <a href="contacts.html" class="btn btn--small nav__cta">Бесплатный замер</a>
       </nav>
 
-      <a href="contacts.html" class="btn btn--small header__cta">Бесплатный замер</a>
+      <a href="#form" class="btn btn--small header__cta">Бесплатный замер</a>
 
       <button class="burger" id="burger" aria-label="Меню">
         <span></span><span></span><span></span>
@@ -38,11 +38,14 @@
 
     <section class="contacts">
       <div class="container contacts__grid">
+
         <div class="contacts__info reveal">
           <h2 class="section-title">Контакты <span>в Москве</span></h2>
 
           <div class="contact-item">
-            <div class="contact-item__icon">📍</div>
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
             <div>
               <strong>Офис</strong>
               <p>Москва, ул. Складочная, 1, стр. 18, БЦ «Станколит», офис 304</p>
@@ -50,7 +53,9 @@
           </div>
 
           <div class="contact-item">
-            <div class="contact-item__icon">📞</div>
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
             <div>
               <strong>Телефон</strong>
               <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
@@ -58,7 +63,9 @@
           </div>
 
           <div class="contact-item">
-            <div class="contact-item__icon">✉️</div>
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </div>
             <div>
               <strong>E-mail</strong>
               <p><a href="mailto:info@pro-remont.ru">info@pro-remont.ru</a></p>
@@ -66,19 +73,26 @@
           </div>
 
           <div class="contact-item">
-            <div class="contact-item__icon">🕒</div>
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
             <div>
               <strong>Режим работы</strong>
               <p>Пн–Сб: 09:00–20:00, Вс: по договорённости</p>
             </div>
           </div>
 
-          <div class="contacts__map">
-            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1000&q=85" alt="Карта Москвы">
+          <div class="contacts__map-card reveal">
+            <div class="contacts__map-card-bg"></div>
+            <div class="contacts__map-card-content">
+              <span class="contacts__map-card-label">Наш офис в Москве</span>
+              <strong>БЦ «Станколит», ул. Складочная, 1, стр. 18</strong>
+              <a href="https://yandex.ru/maps/?text=Москва%20улица%20Складочная%201%20стр%2018" target="_blank" rel="noopener" class="btn btn--small">Открыть в Яндекс.Картах</a>
+            </div>
           </div>
         </div>
 
-        <div class="contacts__form-wrap reveal">
+        <div class="contacts__form-wrap reveal" id="form">
           <form class="contact-form" id="contactForm">
             <h2>Заявка на бесплатный замер</h2>
             <p class="contact-form__sub">Заполните форму — перезвоним в течение 15 минут и согласуем удобное время.</p>
@@ -94,12 +108,18 @@
             </div>
 
             <div class="form-group">
-              <label for="object">Тип объекта</label>
-              <select id="object" name="object">
-                <option>Квартира</option>
-                <option>Дом</option>
-                <option>Офис</option>
-              </select>
+              <label>Тип объекта</label>
+              <div class="custom-select" data-select data-value="apartment">
+                <button type="button" class="custom-select__btn" aria-haspopup="listbox" aria-expanded="false">
+                  <span data-label>Квартира</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <ul class="custom-select__list" role="listbox">
+                  <li role="option" data-value="apartment" class="is-selected">Квартира</li>
+                  <li role="option" data-value="house">Дом</li>
+                  <li role="option" data-value="office">Офис</li>
+                </ul>
+              </div>
             </div>
 
             <div class="form-group">
@@ -111,6 +131,7 @@
             <p class="contact-form__note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</p>
           </form>
         </div>
+
       </div>
     </section>
   </main>
@@ -129,6 +150,35 @@
     burger?.addEventListener('click', () => {
       burger.classList.toggle('is-open');
       nav.classList.toggle('is-open');
+    });
+
+    document.querySelectorAll('[data-select]').forEach(select => {
+      const btn = select.querySelector('.custom-select__btn');
+      const label = select.querySelector('[data-label]');
+      const options = select.querySelectorAll('[role="option"]');
+
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        document.querySelectorAll('[data-select].is-open').forEach(s => {
+          if (s !== select) s.classList.remove('is-open');
+        });
+        select.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', select.classList.contains('is-open'));
+      });
+
+      options.forEach(opt => {
+        opt.addEventListener('click', () => {
+          options.forEach(o => o.classList.remove('is-selected'));
+          opt.classList.add('is-selected');
+          label.textContent = opt.textContent.trim();
+          select.dataset.value = opt.dataset.value;
+          select.classList.remove('is-open');
+        });
+      });
+    });
+
+    document.addEventListener('click', () => {
+      document.querySelectorAll('[data-select].is-open').forEach(s => s.classList.remove('is-open'));
     });
 
     const form = document.getElementById('contactForm');
