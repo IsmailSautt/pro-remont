@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ПРО.РЕМОНТ — премиальный ремонт квартир, домов и офисов в Москве</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">ПРО<span>.</span>РЕМОНТ</a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link active">Главная</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="portfolio.html" class="nav__link">Портфолио</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+        <a href="contacts.html" class="btn btn--small nav__cta">Бесплатный замер</a>
+      </nav>
+
+      <a href="contacts.html" class="btn btn--small header__cta">Бесплатный замер</a>
+
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__badge">Москва и МО · под ключ</span>
+          <h1 class="hero__title">Премиальный ремонт, который <span>выдерживает время</span></h1>
+          <p class="hero__text">Квартиры, дома и офисы под ключ. Фиксированная смета, дизайн-проект, собственные бригады и гарантия 3 года.</p>
+          <div class="hero__actions">
+            <a href="contacts.html" class="btn">Получить смету</a>
+            <a href="portfolio.html" class="btn btn--outline">Смотреть работы</a>
+          </div>
+          <div class="hero__stats">
+            <div><strong>250+</strong><span>объектов сдано</span></div>
+            <div><strong>3 года</strong><span>гарантии</span></div>
+            <div><strong>0 ₽</strong><span>за замер</span></div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" alt="Премиальный ремонт интерьера">
+          <div class="hero__floating">
+            <strong>Сдано под ключ</strong>
+            <span>78 м² · ЖК «Символ»</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="advantages">
+      <div class="container">
+        <h2 class="section-title">Почему выбирают <span>ПРО.РЕМОНТ</span></h2>
+        <div class="advantages__grid">
+          <div class="advantage-card reveal">
+            <div class="advantage-card__icon">01</div>
+            <h3>Фиксированная смета</h3>
+            <p>Цена не меняется после подписания договора. Все работы и материалы прописаны заранее.</p>
+          </div>
+          <div class="advantage-card reveal">
+            <div class="advantage-card__icon">02</div>
+            <h3>Собственные бригады</h3>
+            <p>Без посредников и случайных подрядчиков. Каждый мастер проходит аттестацию.</p>
+          </div>
+          <div class="advantage-card reveal">
+            <div class="advantage-card__icon">03</div>
+            <h3>Дизайн-проект включён</h3>
+            <p>Разрабатываем планировку и визуализацию до начала работ. Согласуем каждую деталь.</p>
+          </div>
+          <div class="advantage-card reveal">
+            <div class="advantage-card__icon">04</div>
+            <h3>Гарантия 3 года</h3>
+            <p>Отвечаем за результат после сдачи. Устраняем недочёты бесплатно в течение гарантии.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="calculator">
+      <div class="container">
+        <h2 class="section-title reveal">Калькулятор <span>стоимости ремонта</span></h2>
+
+        <div class="calculator__box reveal">
+          <div class="calculator__field">
+            <label>Площадь, м²</label>
+            <div class="calculator__range-row">
+              <input type="range" id="areaRange" min="20" max="200" value="60" step="5">
+              <span class="range-badge" id="areaValue">60 м²</span>
+            </div>
+          </div>
+
+          <div class="calculator__field">
+            <label>Тип объекта</label>
+            <div class="custom-select" data-select>
+              <button type="button" class="custom-select__btn" aria-haspopup="listbox" aria-expanded="false">
+                <span data-label>Квартира</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="custom-select__list" role="listbox">
+                <li role="option" data-value="1" class="is-selected">Квартира</li>
+                <li role="option" data-value="1.1">Дом</li>
+                <li role="option" data-value="1.15">Офис</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="calculator__field">
+            <label>Класс ремонта</label>
+            <div class="custom-select" data-select>
+              <button type="button" class="custom-select__btn" aria-haspopup="listbox" aria-expanded="false">
+                <span data-label>Косметический · 12 000 ₽/м²</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="custom-select__list" role="listbox">
+                <li role="option" data-value="12000" class="is-selected">Косметический · 12 000 ₽/м²</li>
+                <li role="option" data-value="20000">Капитальный · 20 000 ₽/м²</li>
+                <li role="option" data-value="35000">Дизайнерский · 35 000 ₽/м²</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="calculator__result">
+            <span>Примерная стоимость</span>
+            <strong id="totalPrice">720 000 ₽</strong>
+            <small>Точная смета — после бесплатного замера</small>
+            <a href="contacts.html" class="btn btn--small calculator__result-btn">Заказать замер</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="logo">ПРО<span>.</span>РЕМОНТ</div>
+      <p>© 2026 ПРО.РЕМОНТ. Ремонт под ключ в Москве и МО.</p>
+      <a href="contacts.html" class="footer__link">Связаться с нами</a>
+    </div>
+  </footer>
+
+  <script>
+    // Бургер
+    const burger = document.getElementById('burger');
+    const nav = document.getElementById('nav');
+    burger?.addEventListener('click', () => {
+      burger.classList.toggle('is-open');
+      nav.classList.toggle('is-open');
+    });
+
+    // Кастомные селекты
+    document.querySelectorAll('[data-select]').forEach(select => {
+      const btn = select.querySelector('.custom-select__btn');
+      const label = select.querySelector('[data-label]');
+      const options = select.querySelectorAll('[role="option"]');
+
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        document.querySelectorAll('[data-select].is-open').forEach(s => {
+          if (s !== select) s.classList.remove('is-open');
+        });
+        select.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', select.classList.contains('is-open'));
+      });
+
+      options.forEach(opt => {
+        opt.addEventListener('click', () => {
+          options.forEach(o => o.classList.remove('is-selected'));
+          opt.classList.add('is-selected');
+          label.textContent = opt.textContent.trim();
+          select.dataset.value = opt.dataset.value;
+          select.classList.remove('is-open');
+          updatePrice();
+        });
+      });
+    });
+
+    document.addEventListener('click', () => {
+      document.querySelectorAll('[data-select].is-open').forEach(s => s.classList.remove('is-open'));
+    });
+
+    // Калькулятор
+    const areaRange = document.getElementById('areaRange');
+    const areaValue = document.getElementById('areaValue');
+    const totalPrice = document.getElementById('totalPrice');
+    const selects = document.querySelectorAll('[data-select]');
+
+    function updatePrice() {
+      const area = +areaRange.value;
+      const objectSelect = selects[0];
+      const classSelect = selects[1];
+
+      const type = +(objectSelect.dataset.value || objectSelect.querySelector('.is-selected')?.dataset.value || 1);
+      const cls = +(classSelect.dataset.value || classSelect.querySelector('.is-selected')?.dataset.value || 12000);
+
+      areaValue.textContent = area + ' м²';
+      totalPrice.textContent = Math.round(area * type * cls).toLocaleString('ru-RU') + ' ₽';
+    }
+
+    areaRange.addEventListener('input', updatePrice);
+    updatePrice();
+
+    // Reveal при скролле
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
